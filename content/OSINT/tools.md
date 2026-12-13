@@ -65,6 +65,8 @@ Large repositories of all kinds of OSINT tools
     * WiFi network search
 * [Webmii](https://webmii.com/)
     * People search
+* [UserSearch](https://usersearch.com/)
+    * Username, email and phone research with public and premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 * [GrayHatWarfare Buckets](https://buckets.grayhatwarfare.com/)
     * Public cloud bucket Search
 
